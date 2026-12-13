@@ -1,0 +1,7 @@
+audio_cache/
+audio_cache_zh_v2/
+data/cge_hsk1.html
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
